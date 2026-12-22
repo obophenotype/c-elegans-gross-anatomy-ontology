@@ -2,6 +2,10 @@ id: wbbt
 title: "C. elegans Gross Anatomy Ontology"
 github_org: obophenotype
 repo: c-elegans-gross-anatomy-ontology
+git_main_branch: master
+workflows:
+  - qc
+  - diff
 report_fail_on: none
 namespaces: 
   - http://purl.obolibrary.org/obo/WBbt_
